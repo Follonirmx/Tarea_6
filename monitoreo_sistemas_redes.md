@@ -242,19 +242,3 @@ sudo lynis audit system --quick
 ```
 
 ---
-
-## 📋 Notas Importantes
-
-- **Arch Linux vs Ubuntu:** Arch utiliza `pacman`, mientras Ubuntu usa `apt`.
-- **Nombres de paquetes:** Pueden variar ligeramente entre distribuciones.
-- **Permisos:** Algunas herramientas como `lynis` y `nmap` requieren permisos de superusuario.
-- **Actualizaciones:** Mantén las herramientas actualizadas para máxima seguridad y funcionalidad.
-
----
-
-## 🔗 Recursos Adicionales
-
-- [📘 Documentación oficial de htop](https://htop.dev/)
-- [📗 Manual de glances](https://nicolargo.github.io/glances/)
-- [📙 Guía de nmap](https://nmap.org/book/)
-- [📕 Documentación de lynis](https://cisofy.com/lynis/)
